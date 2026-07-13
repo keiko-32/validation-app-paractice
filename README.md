@@ -39,7 +39,13 @@ http://localhost/register
 - パスワード確認が一致しないとエラーになる
 - 正しく入力すると登録完了画面が表示される
 
-### 確認画面
-- ![登録フォーム](images/register.png)
-- ![登録エラー画面](images/register.error.png)
-- ![登録完了画面](images/Registration.png)
+## 確認画面
+
+### 登録フォーム
+![登録フォーム](images/register.png)
+
+### バリデーションエラー画面
+![登録エラー画面](images/register.error.png)
+
+### 登録完了画面
+![登録完了画面](images/Registration.png)
