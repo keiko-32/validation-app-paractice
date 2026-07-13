@@ -40,6 +40,6 @@ http://localhost/register
 - 正しく入力すると登録完了画面が表示される
 
 ### 確認画面
-![登録フォーム](images/register.png)
-![登録エラー画面](images/register.error.png)
-![登録完了画面](images/Registration.png)
+- ![登録フォーム](images/register.png)
+- ![登録エラー画面](images/register.error.png)
+- ![登録完了画面](images/Registration.png)
